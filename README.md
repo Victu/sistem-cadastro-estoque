@@ -121,7 +121,7 @@ Permite selecionar múltiplos produtos e removê-los do sistema.
 
 ## ℹ️ Informações adicionais
 
-Inicialmente, este projeto também foi meu objeto de estudo para pôr em pratica meus conhecimentos sobre:
+Inicialmente, este projeto também foi meu objeto de estudo para pôr em prática meus conhecimentos sobre:
 
 * PHP
 * MySQL
